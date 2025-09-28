@@ -1,4 +1,6 @@
-﻿namespace ProductManagement.Models
+﻿using ProductManagement.Models.Abstract;
+
+namespace ProductManagement.Models.Concrete
 {
     public class Product : BaseEntity
     {

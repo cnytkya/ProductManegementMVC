@@ -1,5 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using ProductManagement.Models;
+using ProductManagement.Models.Concrete;
 
 namespace ProductManagement.Data
 {
