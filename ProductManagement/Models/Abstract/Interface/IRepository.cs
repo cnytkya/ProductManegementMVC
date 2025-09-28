@@ -6,6 +6,7 @@
         IEnumerable<T> GetAll();
         T GetById(int id);
         void Add(T entity);
+        void Save();
         //void Insert(T entity);
         //void Create(T entity);
         void Update(T entity);

@@ -1,10 +1,12 @@
 ﻿using ProductManagement.Models.Abstract;
+using System.ComponentModel.DataAnnotations;
 
 namespace ProductManagement.Models.Concrete
 {
     public class Product : BaseEntity
     {
         public decimal Price { get; set; }//finansal değerler için decimal
+        [Required(ErrorMessage = "Stok alanı doldurulması zorunlu bir alandır.")]
         public int Stock { get; set; }
         
         //foreign key(navigation property)

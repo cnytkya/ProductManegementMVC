@@ -7,7 +7,8 @@ namespace ProductManagement.Models.Abstract
     {
         //[Key]
         public int Id { get; set; }//benzersiz(uniq) kimlik(identity). Primary key, yani bir bir artan.
-        public string? Name { get; set; }//Yşil izgiler hata değildir,c# uyarıyor. burda Name alanı boş bırakılsın mı? diye soruyor. Eğer string? yaparsan bu alan boş bırakılabilir demiş olursun.
+        [Required(ErrorMessage = "Ad alanı boş bırakılamaz")]
+        public string Name { get; set; }//Yşil izgiler hata değildir,c# uyarıyor. burda Name alanı boş bırakılsın mı? diye soruyor. Eğer string? yaparsan bu alan boş bırakılabilir demiş olursun.
         public DateTime CraetedDate { get; set; } = DateTime.Now;
     }
 }
